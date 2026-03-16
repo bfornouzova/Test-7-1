@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Vonný bar – Posoudit vůni</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Vonný bar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Náš bar</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="posoudit.html">Posoudit vůni</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://github.com/tvoje-jmeno" target="_blank">Můj GitHub</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container my-4">
+    <section class="d-flex justify-content-center">
+        <form class="scent-form w-100">
+            <h2 class="mb-4 text-center">Posoudit vůni</h2>
+
+            <!-- Název vůně -->
+            <div class="mb-3">
+                <label for="nazev" class="form-label">Název vůně *</label>
+                <input type="text" class="form-control" id="nazev" required placeholder="např. Jarní louka, Lesní ticho, Noční experiment">
+            </div>
+
+            <!-- Typ vůně -->
+            <div class="mb-3">
+                <span class="form-label d-block mb-1">Typ vůně</span>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="typVune" id="typKvetinova" value="kvetinova" checked>
+                    <label class="form-check-label" for="typKvetinova">květinová</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="typVune" id="typOvocna" value="ovocna">
+                    <label class="form-check-label" for="typOvocna">ovocná</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="typVune" id="typDrevita" value="drevita">
+                    <label class="form-check-label" for="typDrevita">dřevitá</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="typVune" id="typExperimentalni" value="experimentalni">
+                    <label class="form-check-label" for="typExperimentalni">experimentální</label>
+                </div>
+            </div>
+
+            
+            <div class="mb-3">
+    <label for="datum" class="form-label">Datum vytvoření vůně</label>
+    <input type="date" class="form-control" id="datum">
+</div>
+
+            
+            <div class="mb-3">
+                <label for="intenzita" class="form-label">Intenzita vůně (0–100)</label>
+                <input type="range" class="form-range" id="intenzita" min="0" max="100" value="50"
+                       oninput="document.getElementById('intenzitaValue').textContent = this.value;">
+                <div>Aktuální hodnota: <span id="intenzitaValue">50</span></div>
+            </div>
+
+            
+            <div class="mb-3">
+                <label for="barva" class="form-label">Barva vůně</label>
+                <input type="color" class="form-control form-control-color" id="barva" value="#ffcc88">
+            </div>
+
+            
+            <div class="mb-3">
+                <label for="kod" class="form-label">Kód vzorku</label>
+                <input type="text" class="form-control" id="kod" placeholder="např. VB-123A, FR-98K, CZ-4512B">
+            </div>
+
+            <div class="mb-3">
+                <label for="obrazek" class="form-label">Obrázek vzorku</label>
+                <input type="file" class="form-control" id="obrazek" accept="image/*">
+            </div>
+            
+            <div class="mb-3">
+                <label for="email1" class="form-label">Email žadatele</label>
+                <input type="email" class="form-control" id="email1">
+            </div>
+            <div class="mb-3">
+                <label for="email2" class="form-label">Email žadatele znovu</label>
+                <input type="email" class="form-control" id="email2">
+            </div>
+
+            
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary">Odeslat</button>
+                <button type="reset" class="btn btn-secondary">Resetovat</button>
+            </div>
+        </form>
+    </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
